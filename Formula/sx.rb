@@ -4,28 +4,28 @@
 class Sx < Formula
   desc "use searxng from the command line"
   homepage "https://github.com/byteowlz/sx"
-  version "2.5.0"
+  version "2.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/byteowlz/sx/releases/download/v2.5.0/sx-v2.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ec54744e938d8ca6703e3b0779a67c08472582145337b0d3107467f853e2fcfc"
+      url "https://github.com/byteowlz/sx/releases/download/v2.6.0/sx-v2.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3dbbdedd4e8489b73739ee2803a6a11a2c434f7bc221b3d3683076ae7c658047"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/byteowlz/sx/releases/download/v2.5.0/sx-v2.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "cf1b8cf3baa477eae1825d52358ca311ca420b53adf53897c641d882daa6ce48"
+      url "https://github.com/byteowlz/sx/releases/download/v2.6.0/sx-v2.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "07427e6ff27e14e1ef489e636015b7015a7518704e5c30e5f2c25712676c79ee"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/byteowlz/sx/releases/download/v2.5.0/sx-v2.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "668c920d27f32d27d4226b3ac1816820bc22da1c8356714af1820c392c7c66af"
+      url "https://github.com/byteowlz/sx/releases/download/v2.6.0/sx-v2.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f7d879425cd09646f084c58e5a34c129477ffd56bce97aa1108ce733929a39e5"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/byteowlz/sx/releases/download/v2.5.0/sx-v2.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2a69bc7af43511f7c3b822e682a79db0b40c1080da60929754401b8faa33775c"
+      url "https://github.com/byteowlz/sx/releases/download/v2.6.0/sx-v2.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5c334d50bbbedfc729490f456b14e2a7b7ad01cd3e69e1765958dc29790c2964"
     end
   end
 
