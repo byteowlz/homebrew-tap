@@ -4,28 +4,28 @@
 class Skdlr < Formula
   desc "Cross-platform task scheduler with native OS integration"
   homepage "https://github.com/byteowlz/skdlr"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/byteowlz/skdlr/releases/download/v0.3.0/skdlr-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "9d2bbf6b032e4e12a307a3f45d6be6dfefd605953a6ba2212a0881af7db4db10"
+      url "https://github.com/byteowlz/skdlr/releases/download/v0.4.0/skdlr-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "2ffab0201ba48057455f5579c1c4c4d4c12d01c4afcccca1b6d4571834a36864"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/byteowlz/skdlr/releases/download/v0.3.0/skdlr-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8717e8708dd752d1101bb720aac8ebe3ecc9147ca6b80cdd45fd4a13401dc58c"
+      url "https://github.com/byteowlz/skdlr/releases/download/v0.4.0/skdlr-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "fe79f3e4a9f4505a4089ac7548c452ac103bcdb5b4bcd0272122762ad62978cb"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/byteowlz/skdlr/releases/download/v0.3.0/skdlr-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4c23846664cf831f594d707e1dbb4166d39ba5d6b04c8321082544a1a2a77439"
+      url "https://github.com/byteowlz/skdlr/releases/download/v0.4.0/skdlr-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5f6af3d0aedfb0a56be29b190bed57fe69567f897a46a069a8f6ff0e595a32f3"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/byteowlz/skdlr/releases/download/v0.3.0/skdlr-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b1c09c120200980f8dec6f48293ff3de3e9238c6f2ca5034f20fd07c9b0fb1da"
+      url "https://github.com/byteowlz/skdlr/releases/download/v0.4.0/skdlr-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "687d4996b8e7144f7dff00e867931198381f85275a0fc40b4b60d60ac6bdf167"
     end
   end
 
